@@ -1,1 +1,1 @@
-print(hello git welcom )
+print("hello git welcom",  d)
